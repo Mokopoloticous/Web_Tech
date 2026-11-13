@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form>
+        <label for="fname">First name:</label>
+        <input type="text" name="fname" id="fname" required><br>
+        <label for="lname">Last name:</label>
+        <input type="text" name="lname" id="lname" required><br>
+        <label for="mname">Middle:</label>
+        <input type="text" name="mname" id="mname" required><br><br>
+
+        <label for="Sno">Student ID:</label>
+        <input type="number" name="Sno" id="Sno" maxlength="9" minlength="9" placeholder="00-0000-000" required><br><br>
+
+        <label for="em">Email:</label>
+        <input type="email" name="em" id="em" placeholder="Enter email" required><br><br>
+
+        <label for="pass">Password:</label>
+        <input type="password" name="pass" id="pass" minlength="8" required><br><br>
+
+        <label for="B">Birth Date:</label>
+        <input type="date" name="B" id="B" required><br><br>
+
+        <p>Gender:</p>
+        <input type="radio" name="M" id="M" value="Male">
+        <label for="M">Male</label><br>
+        <input type="radio" name="F" id="F" value="Female">
+        <label for="F">Female</label><br><br>
+
+        <p>Program:</p>
+        <input type="checkbox" name="cje" id="cje">
+        <label for="cje">Criminal Justice Education</label>
+        <select name="cje" id="cje">
+            <option value="">BSC</option>
+            <option value="">BSFS</option>
+            <option value="">BSISM</option>
+        </select><br>
+
+        <input type="checkbox" name="itcs" id="itcs">
+        <label for="itcs">Information Technology & Computer Science</label>
+        <select name="itcs" id="itcs">
+            <option value="bscs">BSCS</option>
+            <option value="bsda">BSDA</option>
+            <option value="bsit">BSIT</option>
+        </select><br>
+
+        <input type="checkbox" name="te" id="te">
+        <label for="te">Teacher Education</label>
+        <select name="te" id="te">
+            <option value="ec">Early Childhood Education</option>
+            <option value="e">Elementary</option>
+            <option value="sne">Special Needs Education</option>
+            <option value="pe">Physical Education</option>
+            <option value="se">Secondary Education</option>
+        </select><br>
+
+        <input type="checkbox" name="a" id="a">
+        <label for="a">Accountancy</label>
+        <select name="a" id="a">
+            <option value="bsa">BSA</option>
+            <option value="ma">Management Accounting</option>
+            <option value="ais">Accounting Information System</option>
+            <option value="fs">Forensic Accounting</option>
+        </select><br>
+
+        <input type="checkbox" name="as" id="as">
+        <label for="as">Arts and Sciences</label>
+        <select name="as" id="as">
+            <option value="els">English Language Studies</option>
+            <option value="c">Communication</option>
+            <option value="ps">Political Science</option>
+            <option value="p">Psychology</option>
+            <option value="bs">Behavioral Science</option>
+        </select><br><br>
+
+        <label for="hobbies">Hobbies:</label><br>
+        <textarea name="hobbies" id="hobbies" rows="4" cols="35" placeholder="Enter hobbies here"></textarea><br><br>
+
+        <label for="add">Address:</label>
+        <input type="text" name="add" id="add" required><br><br>
+
+        <label for="commennts">Comments:</label><br>
+        <textarea name="comments" id="comments" rows="4" cols="35"></textarea><br><br>
+
+        <input type="submit" value="Submit"><br>
+        <input type="reset" value="Reset"><br><br>
+
+        <input type="button" value="Next">
+    </form>
+</body>
+</html>
