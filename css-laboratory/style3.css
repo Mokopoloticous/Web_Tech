@@ -1,0 +1,33 @@
+body {
+    font-family: sans-serif;
+    background-color: beige;
+}
+
+header h1 {
+    size: 32px;
+    color: darkblue;
+    text-align: center;
+}
+
+section h1 {
+    size: 22px;
+    color: darkgreen;
+}
+
+p {
+    size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    color: peru;
+    text-decoration: none;
+}
+
+li {
+    line-height: 1.0;
+}
+a:hover {
+    color: green;
+    text-decoration: underline;
+}
